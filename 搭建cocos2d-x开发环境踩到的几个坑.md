@@ -15,5 +15,11 @@ cocos studio支持运行各种模拟器，进而在模拟器上面运行cocos项
 
 然而，对于每一种模拟器，cocos studio都依赖于其对应的framework及库。例如，要在win32模拟器中运行App，则需要安装VS 2015及其C++ tool。要在安卓模拟器中运行App，则需要安装Android SDK。而VS、Android SDK的安装，都需要消耗很多时间。
 
+# 第三个坑：print方法无法输出到console
+AppDelegate.cpp 加上一句 
+
+
+    engine->executeString("print = release_print");
+
 # cocos studio重要功能：制作csb界面文件
 csb文件是一种描述cocos界面的资源文件。开发者可以在cocos studio中绘制界面，生成csb文件。csb文件类似于微软WPF中的XML界面描述文件，但可能更紧凑。被加载到App中后，实际上就创建了一个Scene Tree。
