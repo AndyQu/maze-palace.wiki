@@ -22,4 +22,4 @@ AppDelegate.cpp 加上一句
     engine->executeString("print = release_print");
 
 # cocos studio重要功能：制作csb界面文件
-csb文件是一种描述cocos界面的资源文件。开发者可以在cocos studio中绘制界面，生成csb文件。csb文件类似于微软WPF中的XML界面描述文件，但可能更紧凑。被加载到App中后，实际上就创建了一个Scene Tree。
+csb文件是一种描述cocos界面的资源文件。开发者可以在cocos studio中绘制界面，生成csb文件。csb文件类似于微软WPF中的XML界面描述文件，但可能更紧凑。被加载到App中后，实际上就创建了一个Scene Tree。csd是可修改的ccstudio工程文件，csb是导出的资源文件.
