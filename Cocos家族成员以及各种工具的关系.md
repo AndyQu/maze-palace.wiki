@@ -21,3 +21,7 @@ cocos2d-x 2.x 是触控开发的，主要使用 C++，但可以使用 lua 或者
 cocos2d-js与cocos2d-javascript不是一回事。cocos2d-javascript是新西兰人Ryan Williams移植的基于 HTML5 Canvas的webgame引擎
 
 CocosBuilder是一款原生的支持cocos2d和cocos2d-x的UI编辑器，一开始针只是对cocos2d的简单快速进行精灵，层，场景布局的工具http://blog.sina.com.cn/s/blog_6084f58801013voy.html 。现在触控开发的一款编辑器Cocos Studio的功能要更加全面，CocosBuilder已落后，并且也不会再对它进行更新了。但是在做项目中发现，仍然有不少团队在使用CocosBuilder http://www.colabug.com/thread-1101732-1-1.html
+
+Cocos Studio参考资料    
+        CocoStudio在线手册： http://upyun.cocimg.com/CocoStudio/helpdoc/v1.0.0.0/zh/index.html 
+        官网wiki： http://www.cocos2d-x.org/wiki/CocoStudio 
