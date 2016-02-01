@@ -8,7 +8,6 @@
     来源：知乎
 
 cocos2d-x 2.x 是触控开发的，主要使用 C++，但可以使用 lua 或者 js 绑定来开发。由于触控开发的 lua 绑定不太给力，所以 quick 诞生了，对 cocos2d-x 做了一些修改，增强了 lua 的功能，封装了一些 API ，提供了一个 quick player 方便测试。后来 quick 火了，触控就把 quick 团队收购了。但是触控并不重视 lua，他们有专门的团队做 js 绑定，但 lua 开发好像只有1个人。而且貌似触控并没有让 quick 团队来负责 cocos2d-x 的 lua 开发，所以 cocos2d-x lua 和 quick 还是独立发展的。后来貌似通过努力，cocos2d-x 的 lua 开发终于交给了quick 团队。后来触控似乎要取消 quick，将 quick 的功能集成进入了 cocos2d-x 3.3，quick 不再单独发布。但是貌似后来触控高层又改了主意，quick 还是单独发布了。
-
     目前的quick叫做quick-cocos2d-x社区版，由泰然网(http://www.tairan.com/)负责维护，2016年1月18日发布了Quick-Cocos2d-x 社区版 3.6.1 Release。
 
 其中提到：
