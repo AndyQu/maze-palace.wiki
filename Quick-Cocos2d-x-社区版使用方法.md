@@ -17,7 +17,7 @@
    Sublime Text ver2.0.2
 ## 基本流程如书3.1节所示
    首先安装Quick引擎，双击setup_win.bat即可
-   然后安装Sublime2, 并且要通过Package Control安装QuickXDev插件
+   然后安装Sublime2, 并且安装QuickXDev插件，社区版本为quick-community-dev
    安装教程可以在http://tairan.com/archives/10542/ 找到
 
 # 结果
